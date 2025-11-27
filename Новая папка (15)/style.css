@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    background: #0d1117;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+/* HEADER */
+.header {
+    background: #1b2430;
+    padding: 10px 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+.header__links a {
+    color: #c9ced6;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header__links .active {
+    color: #f4c542;
+}
+
+.header__right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.form__box {
+    background: #253041;
+    display: flex;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.form__box input {
+    background: none;
+    border: none;
+    outline: none;
+    color: #fff;
+}
+
+.form__box img {
+    width: 18px;
+    margin-left: 8px;
+}
+
+select {
+    background: #253041;
+    color: #fff;
+    border: none;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+/* HERO IMAGE */
+.hero img {
+    width: 100%;
+    display: block;
+}
+
+/* MAJOR UPDATES */
+.updates h2 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.updates__row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.updates__row img {
+    width: 250px;
+    border-radius: 6px;
+}
+
+/* CHAMPIONS, TEAMS */
+.champions, .teams {
+    background: #1c2533;
+    padding: 40px 0;
+    margin-bottom: 20px;
+}
+
+.champions__content, 
+.teams__content {
+    display: flex;
+    gap: 25px;
+}
+
+.champ__img, .team__img {
+    width: 250px;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+.footer {
+    background: #1c1f26;
+    padding: 20px 0;
+}
+
+.footer__links {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    padding: 0;
+    color: #c9ced6;
+}
